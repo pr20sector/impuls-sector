@@ -1,0 +1,6 @@
+{
+  "name": "ПУЛЬС БИЗНЕСА",
+  "description": "Единая система оперативного управленческого контроля компании (BI-дашборд для 23-листовой выгрузки из 1С)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

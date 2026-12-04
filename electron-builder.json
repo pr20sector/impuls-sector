@@ -1,0 +1,40 @@
+{
+  "appId": "by.selik.pulsbiznesa",
+  "productName": "Пульс Бизнеса",
+  "directories": {
+    "output": "release",
+    "buildResources": "resources"
+  },
+  "files": [
+    "dist/**/*",
+    "dist-electron/**/*",
+    "resources/**/*",
+    "package.json"
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "resources/iconFind.ico"
+  },
+  "mac": {
+    "category": "public.app-category.business",
+    "target": ["dmg"],
+    "icon": "resources/iconFind.ico"
+  },
+  "linux": {
+    "category": "Office",
+    "target": ["AppImage"],
+    "icon": "resources/iconFind.ico"
+  },
+  "nsis": {
+	"shortcutName": "Пульс Бизнеса",
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true
+  }
+}
